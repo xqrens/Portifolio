@@ -1,603 +1,229 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de Luiz Eduardo: cursando Aprendizagem Industrial de Assistente Administrativo, jovem aprendiz nos Correios e criador de projetos web.">
-  <meta name="author" content="Luiz Eduardo Benta Souza">
-  <meta name="theme-color" content="#080b10">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c12">
+  <meta name="description" content="Portfólio de Luiz Eduardo: projetos web feitos com HTML, CSS e JavaScript, estudos e formas de contato.">
+  <meta name="author" content="Luiz Eduardo">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Luiz Eduardo | Assistente Administrativo, Correios e projetos web">
-  <meta property="og:description" content="Projetos web, Aprendizagem Industrial de Assistente Administrativo em andamento e experiência como jovem aprendiz nos Correios.">
-  <meta property="og:url" content="https://portifolio-projetos-git-main-pedro-luiz.vercel.app/">
-  <meta property="og:image" content="https://portifolio-projetos-git-main-pedro-luiz.vercel.app/Img/2.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://portifolio-projetos-git-main-pedro-luiz.vercel.app/">
-  <meta name="mental-project-url" content="https://xqrens-portifolio.vercel.app/">
-  <title>Luiz Eduardo | Portfólio · XQRENS</title>
+  <meta property="og:title" content="Luiz Eduardo | Portfólio">
+  <meta property="og:description" content="Projetos web, experiências e contatos.">
+  <title>Luiz Eduardo | Portfólio</title>
   <link rel="icon" href="./Img/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="./Img/favicon-32x32.png" sizes="32x32">
-  <link rel="apple-touch-icon" href="./Img/apple-touch-icon.png">
-  <link rel="manifest" href="./Img/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=xqrens-20261028-copy-punpun-v1">
-  <link rel="stylesheet" href="./portfolio-2026.css?v=20261103-clean">
-<link rel="stylesheet" href="./portfolio-plus.css?v=20261027-player-v2">
-  <script defer src="./script.js?v=xqrens-20261028-punpun-v1"></script>
-<script defer src="./portfolio-plus.js?v=20261027-player-v2"></script>
-  <script defer src="./portfolio-2026.js?v=20261103-clean"></script>
-  <script>try { const motion=localStorage.getItem("xqrens-motion"); if(motion==="on"||motion==="off")document.documentElement.dataset.motion=motion; } catch(e) {}</script>
-  <link rel="stylesheet" href="./portfolio-evolve.css?v=20261109-studio">
-  <script defer src="./portfolio-evolve.js?v=20261109-studio"></script>
-  <script>
-    try {
-      const theme = localStorage.getItem("xq-studio-tone");
-      if (["violet","mint","ice"].includes(theme)) document.documentElement.dataset.xqTheme = theme;
-      if (localStorage.getItem("xq-focus") === "on") document.documentElement.dataset.xqFocus = "on";
-    } catch (error) { /* Preferências opcionais */ }
-  </script>
-  <link rel="stylesheet" href="./apps/portfolio-apps.css?v=20261110">
+  <style>
+    :root{color-scheme:dark;--bg:#0c0c12;--surface:#14141c;--surface2:#1b1a26;--border:#302e3d;--text:#f5f2fd;--muted:#aaa6ba;--violet:#b29afa;--violetDeep:#7556cf;--max:1140px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:94px}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    button,a{ -webkit-tap-highlight-color:transparent }
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--violet);outline-offset:5px;border-radius:7px}
+    .container{width:min(var(--max),calc(100% - 44px));margin-inline:auto}
+    .skip{position:absolute;top:-80px;left:20px;background:var(--violet);color:#131019;padding:10px 14px;z-index:9}
+    .skip:focus{top:10px}
+    .header{position:sticky;top:0;z-index:5;background:rgba(12,12,18,.94);border-bottom:1px solid var(--border);backdrop-filter:blur(18px)}
+    .header .container{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+    .logo{font-size:1.1rem;font-weight:850;letter-spacing:-.04em}
+    .logo b{color:var(--violet)}
+    nav{display:flex;gap:26px;align-items:center}
+    nav a{font-size:.88rem;color:var(--muted);transition:color .18s}
+    nav a:hover{color:var(--text)}
+    .hero{position:relative;padding:112px 0 92px;overflow:hidden;border-bottom:1px solid var(--border)}
+    .hero:before{content:"";position:absolute;inset:-200px -100px auto auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(111,79,191,.24),transparent 65%);pointer-events:none}
+    .hero .container{position:relative}
+    .eyebrow,.section-kicker{font-size:.73rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase;color:var(--violet)}
+    h1,h2,h3,p{margin-top:0}
+    h1{max-width:940px;font-weight:820;line-height:1.06;font-size:clamp(3.35rem,9vw,6.75rem);letter-spacing:-.075em;margin:22px 0 25px}
+    h1 span{color:var(--violet)}
+    .lead{font-size:clamp(1.03rem,2vw,1.3rem);color:#c5c1d2;max-width:730px;line-height:1.85}
+    .tags{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 33px}
+    .tags span{border:1px solid var(--border);border-radius:30px;background:rgba(255,255,255,.025);padding:5px 13px;font-size:.78rem;color:#c3bed0}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .button{padding:13px 20px;border:1px solid var(--border);border-radius:12px;font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:15px;transition:transform .18s,border-color .18s,background .18s}
+    .button:hover{transform:translateY(-2px);border-color:var(--violet)}
+    .button.primary{background:var(--violet);border-color:var(--violet);color:#14101f}
+    .button.primary:hover{background:#c3b2ff}
+    section.content{padding:80px 0 24px}
+    .section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}
+    h2{font-size:clamp(1.9rem,4vw,2.65rem);line-height:1.16;letter-spacing:-.045em;margin:10px 0 0}
+    .section-subtitle{color:var(--muted);max-width:490px;margin:0;font-size:.94rem}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .featured{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .project-card{display:flex;flex-direction:column;min-height:225px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:25px;transition:background .2s,border-color .2s,transform .2s}
+    .project-card:hover{background:var(--surface2);border-color:#65538a;transform:translateY(-3px)}
+    .featured .project-card{min-height:270px;padding:30px;background:linear-gradient(140deg,#201b30 0%,#14141c 70%)}
+    .project-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:21px}
+    .category{color:var(--violet);font-weight:800;font-size:.7rem;letter-spacing:.11em;text-transform:uppercase}
+    .arrow{font-size:1.25rem;color:#c9b9ff}
+    h3{font-size:1.28rem;letter-spacing:-.035em;line-height:1.28;margin-bottom:12px}
+    .featured h3{font-size:1.8rem}
+    .project-card p{color:var(--muted);font-size:.9rem;line-height:1.7;margin:0 0 23px;max-width:530px}
+    .card-link{font-weight:750;font-size:.89rem;color:var(--violet);margin-top:auto;align-self:flex-start;border-bottom:1px solid transparent}
+    .card-link:hover{border-bottom-color:var(--violet)}
+    .small-heading{font-size:1.18rem;font-weight:750;letter-spacing:-.025em;margin:48px 0 17px}
+    .note{color:var(--muted);font-size:.86rem;margin:12px 0 0}
+    details{border:1px solid var(--border);border-radius:18px;background:var(--surface);margin-top:22px;padding:0 23px}
+    summary{cursor:pointer;font-weight:750;padding:21px 0;display:flex;align-items:center;justify-content:space-between;gap:15px;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";color:var(--violet);font-size:1.5rem;font-weight:450}
+    details[open] summary:after{content:"−"}
+    .exercise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 0 22px}
+    .exercise{font-size:.87rem;display:flex;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:9px;color:#c8c3d5;background:var(--surface2)}
+    .exercise span{color:var(--violet)}
+    .exercise:hover{background:#302641}
+    .contact{padding-bottom:90px!important}
+    .contact-box{border:1px solid var(--border);border-radius:20px;background:linear-gradient(140deg,#1d1930,#14141c);padding:34px}
+    .contact-box p{color:var(--muted);max-width:610px}
+    .contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    footer{border-top:1px solid var(--border);color:var(--muted);font-size:.79rem;padding:26px 0}
+    footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-heading{display:block}.section-subtitle{margin-top:12px}}
+    @media(max-width:590px){.container{width:min(var(--max),calc(100% - 30px))}.header .container{min-height:67px}.logo{font-size:1rem}nav{gap:13px}nav a{font-size:.77rem}.hero{padding:76px 0 65px}.grid,.featured,.exercise-grid{grid-template-columns:1fr}.project-card,.featured .project-card{min-height:unset;padding:23px}section.content{padding-top:63px}.section-heading{margin-bottom:22px}.contact-box{padding:24px}h1{font-size:clamp(3.5rem,13vw,5.3rem)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#sobre">Ir para o conteúdo</a>
-
-  <header class="site-header" id="inicio">
-    <div class="container header-content">
-      <a class="brand" href="#inicio" aria-label="Luiz Eduardo, voltar ao início">
-        <span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span>
-        <span>LUIZ<span class="brand-dot">.</span><small>PORTFÓLIO PESSOAL</small></span>
-      </a>
-      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre mim</a>
-
-
-<a href="#projetos">Projetos</a>
-        <a href="#xq-apps">Apps</a>
-        <a href="#spotify">Spotify</a>
-        <a href="#mente">Mente em Flor</a>
-
-
-        <a href="#bastidores">Bastidores</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <div class="header-right">
-        <button type="button" class="xq-search-launch" id="xqCommandLaunch" aria-haspopup="dialog" aria-controls="xqCommand" title="Pesquisar seções e projetos (Ctrl+K)">⌕ Buscar <kbd>Ctrl K</kbd></button>
-        <a class="header-github" href="https://github.com/xqrens/Portifolio" target="_blank" rel="noopener noreferrer" aria-label="Ver o código do portfólio no GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.64c.55.1.76-.24.76-.53v-2.05c-3.08.67-3.73-1.3-3.73-1.3-.5-1.26-1.23-1.6-1.23-1.6-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.95 1.63 3.17 1.16.1-.72.39-1.2.7-1.47-2.46-.28-5.05-1.23-5.05-5.49 0-1.21.44-2.21 1.15-2.99-.11-.28-.5-1.41.11-2.94 0 0 .94-.3 3.05 1.14A10.6 10.6 0 0 1 12 6.28c.94 0 1.87.12 2.74.37 2.12-1.44 3.04-1.14 3.04-1.14.61 1.53.22 2.66.11 2.94.72.78 1.15 1.78 1.15 2.99 0 4.27-2.59 5.2-5.06 5.48.4.34.75 1.02.75 2.06v3.03c0 .3.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></svg>
-          <span class="github-text">GitHub ↗</span>
-        </a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+<a href="#main" class="skip">Ir para o conteúdo</a>
+<header class="header">
+  <div class="container">
+    <a class="logo" href="#inicio" aria-label="Voltar ao início">LUIZ<b>.</b>EDUARDO</a>
+    <nav aria-label="Menu principal">
+      <a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#contatos">Contato</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="inicio" aria-labelledby="nome">
+    <div class="container">
+      <span class="eyebrow">Portfólio · Desenvolvimento web</span>
+      <h1 id="nome">Luiz Eduardo<span>.</span></h1>
+      <p class="lead" id="sobre">Sou estudante de Administração no SENAI e jovem aprendiz nos Correios. Desenvolvo projetos web para aprender na prática, usando principalmente HTML, CSS e JavaScript.</p>
+      <div class="tags" aria-label="Tecnologias e ferramentas"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git & GitHub</span></div>
+      <div class="buttons">
+        <a class="button primary" href="#projetos">Ver meus projetos <span aria-hidden="true">↗</span></a>
+        <a class="button" href="#contatos">Entrar em contato <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-  </header>
-
-  <main>
-    <section class="hero" aria-labelledby="heroTitle">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-badges">
-            <span class="pill"><i aria-hidden="true"></i> PROJETOS WEB INDEPENDENTES</span>
-            <span class="pill">ASSISTENTE ADMINISTRATIVO / CORREIOS</span>
-          </div>
-          <span class="xq-cinema-line" aria-hidden="true">PORTFÓLIO PESSOAL · 2026</span>
-          <h1 id="heroTitle"><span>Luiz</span><span class="outline-text">Eduardo.</span></h1>
-          <p class="lead">Aluno do curso de <strong>Aprendizagem Industrial de Assistente Administrativo</strong> e jovem aprendiz nos <strong>Correios</strong>. Fora da rotina profissional, desenvolvo projetos pessoais com HTML, CSS e JavaScript. Gosto de transformar ideias em coisas que funcionam, com um pouco da estética dos animes que marcaram meus gostos.</p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#projetos">Explorar meus projetos <span aria-hidden="true">↗</span></a>
-            <a class="btn ghost" href="#sobre">Conhecer o Luiz <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="xq-hero-caption">
-            <span>24 projetos reais para explorar</span>
-            <button class="xq-mini-action" id="xqShare" type="button">Compartilhar portfólio ↗</button>
-            <button class="xq-mini-action" type="button" id="xqQuickSearch">Buscar rapidamente /</button>
-          </div>
-
-
-        </div>
-        <div class="hero-visual">
-          <div class="visual-top-label"><span>MEU UNIVERSO VISUAL</span><span class="signal"><i aria-hidden="true"></i> SYSTEM ONLINE</span></div>
-          <div class="visual-window">
-            <div class="window-bar"><div class="window-lights" aria-hidden="true"><i></i><i></i><i></i></div><span>lain_reference.jpg</span><span>✳ 01</span></div>
-            <div class="visual-image">
-              <img src="./Img/2.jpg" alt="Arte de referência inspirada em Serial Experiments Lain, com personagem de anime diante de uma tela de computador" fetchpriority="high" width="736" height="417">
-              <div class="visual-image-caption"><span>Mais do que escrever código, quero criar experiências.</span><b>アニメ / 1998</b></div>
-            </div>
-          </div>
-          <div class="visual-corner"><img src="./Img/15.jpg" alt="Arte de referência com personagem de anime sob relâmpagos" loading="lazy" width="736" height="417"></div>
-          <span class="corner-label">LAIN / SIGNAL_01</span>
-          <div class="visual-bottom"><span>ANIMES · ARTE · CRIATIVIDADE</span><code>STATUS: APRENDENDO</code></div>
-        </div>
+  </section>
+  <section class="content" id="projetos" aria-labelledby="title-projects">
+    <div class="container">
+      <div class="section-heading">
+        <div><span class="section-kicker">Meu trabalho</span><h2 id="title-projects">Projetos em destaque.</h2></div>
+        <p class="section-subtitle">Sites e aplicativos que desenvolvi durante os estudos. Alguns ainda são protótipos.</p>
       </div>
-    </section>
-
-    <div class="ticker" aria-label="Resumo: projetos de programação e aprendizagem profissional">
-      <div class="container ticker-inner"><span>PROJETOS DE PROGRAMAÇÃO</span><span>APRENDIZADO NA PRÁTICA</span><span>EM CONSTANTE EVOLUÇÃO</span></div>
+      <div class="grid featured">
+        <article class="project-card">
+  <div class="project-card-top"><span class="category">Chat · Protótipo publicado</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>INTERVALO</h3><p>Chat criado para conversar com amigos, com canais e opções de personalização. O site foi publicado como protótipo; o modo online depende da configuração do banco de dados.</p><a class="card-link" href="https://intervalo-chat-xqrens.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir INTERVALO">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+        <article class="project-card">
+  <div class="project-card-top"><span class="category">Site educativo</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Mente em Flor</h3><p>Site educativo com recursos e conteúdos de apoio à saúde mental. Feito com foco em navegação clara e acessibilidade.</p><a class="card-link" href="https://xqrens-portifolio.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Mente em Flor">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+        <article class="project-card">
+  <div class="project-card-top"><span class="category">Web app</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>SENAI Hub</h3><p>Aplicativo de organização de estudos, atividades e anotações direto no navegador.</p><a class="card-link" href="./apps/senai-hub/"  aria-label="Abrir SENAI Hub">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+        <article class="project-card">
+  <div class="project-card-top"><span class="category">Web app</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>XQRENS OS</h3><p>Um painel simples para acompanhar tarefas, prazos e notas.</p><a class="card-link" href="./apps/os/"  aria-label="Abrir XQRENS OS">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+      </div>
+      <h3 class="small-heading">Outros aplicativos</h3>
+      <div class="grid"><article class="project-card">
+  <div class="project-card-top"><span class="category">Finanças</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Violet Finance</h3><p>Controle de entradas, despesas e saldo.</p><a class="card-link" href="./apps/violet-finance/"  aria-label="Abrir Violet Finance">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Protótipo</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Violet Chat</h3><p>Protótipo local para testar salas e temas. Não é um chat online.</p><a class="card-link" href="./apps/violet-chat/"  aria-label="Abrir Violet Chat">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Interface</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Quiet Room</h3><p>Aplicativo de anotações privadas no navegador.</p><a class="card-link" href="./apps/quiet-room/"  aria-label="Abrir Quiet Room">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Organização</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Manga Archive</h3><p>Catálogo para acompanhar leituras e coleções.</p><a class="card-link" href="./apps/manga-archive/"  aria-label="Abrir Manga Archive">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Produtividade</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Focus Void</h3><p>Temporizador de foco e pausas.</p><a class="card-link" href="./apps/focus-void/"  aria-label="Abrir Focus Void">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Trabalho</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>WorkTrack</h3><p>Registro de tarefas e atividades profissionais.</p><a class="card-link" href="./apps/worktrack/"  aria-label="Abrir WorkTrack">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Criatividade</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>XQRENS Studio</h3><p>Ferramenta visual para criar cartões de projetos.</p><a class="card-link" href="./apps/xqrens-studio/"  aria-label="Abrir XQRENS Studio">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">Utilitários</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Pocket Tools</h3><p>Pequenas ferramentas úteis em uma página.</p><a class="card-link" href="./apps/pocket-tools/"  aria-label="Abrir Pocket Tools">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article></div>
+      <h3 class="small-heading">Experimentos em JavaScript</h3>
+      <div class="grid"><article class="project-card">
+  <div class="project-card-top"><span class="category">JavaScript</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Paleta Lab</h3><p>Gerador de paletas com códigos HEX.</p><a class="card-link" href="./lab-paletas/"  aria-label="Abrir Paleta Lab">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">JavaScript</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Focus Room</h3><p>Cronômetro para sessões de estudo.</p><a class="card-link" href="./lab-foco/"  aria-label="Abrir Focus Room">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">JavaScript</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Quiz do Dev</h3><p>Perguntas e respostas sobre desenvolvimento web.</p><a class="card-link" href="./lab-quiz/"  aria-label="Abrir Quiz do Dev">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">JavaScript</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Memory.exe</h3><p>Jogo da memória com contador de tentativas.</p><a class="card-link" href="./lab-memoria/"  aria-label="Abrir Memory.exe">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article>
+<article class="project-card">
+  <div class="project-card-top"><span class="category">JavaScript</span><span aria-hidden="true" class="arrow">↗</span></div>
+  <h3>Notas no navegador</h3><p>Notas rápidas salvas no dispositivo.</p><a class="card-link" href="./lab-notas/"  aria-label="Abrir Notas no navegador">Abrir projeto <span aria-hidden="true">↗</span></a>
+</article></div>
+      <details>
+        <summary>Atividades e exercícios de HTML/CSS (19)</summary>
+        <p class="note">Páginas de estudo feitas em momentos diferentes do aprendizado.</p>
+        <div class="exercise-grid"><a href="./projeto_erro/" class="exercise">Projeto Erro<span aria-hidden="true">↗</span></a>
+<a href="./projeto_album/" class="exercise">Álbum<span aria-hidden="true">↗</span></a>
+<a href="./projeto_botao/" class="exercise">Botão<span aria-hidden="true">↗</span></a>
+<a href="./projeto_curriculo/" class="exercise">Currículo<span aria-hidden="true">↗</span></a>
+<a href="./projeto_diario/" class="exercise">Diário de Rankeada<span aria-hidden="true">↗</span></a>
+<a href="./projeto_evento/" class="exercise">Evento<span aria-hidden="true">↗</span></a>
+<a href="./projeto_fundo/" class="exercise">Fundo<span aria-hidden="true">↗</span></a>
+<a href="./projeto_margin/" class="exercise">Margin<span aria-hidden="true">↗</span></a>
+<a href="./projeto_meuSite/" class="exercise">Meu Site<span aria-hidden="true">↗</span></a>
+<a href="./projeto_passatempo/" class="exercise">Passatempo<span aria-hidden="true">↗</span></a>
+<a href="./projeto_perfil/" class="exercise">Perfil<span aria-hidden="true">↗</span></a>
+<a href="./projeto_planejador/" class="exercise">Planejador<span aria-hidden="true">↗</span></a>
+<a href="./projeto_receita/" class="exercise">Receita<span aria-hidden="true">↗</span></a>
+<a href="./projeto_seletor/" class="exercise">Seletor<span aria-hidden="true">↗</span></a>
+<a href="./projeto_sem%C3%A1foro/" class="exercise">Semáforo<span aria-hidden="true">↗</span></a>
+<a href="./projeto_video/" class="exercise">Vídeo<span aria-hidden="true">↗</span></a>
+<a href="./projeto_visita/" class="exercise">Visita<span aria-hidden="true">↗</span></a>
+<a href="./prova/" class="exercise">Prova<span aria-hidden="true">↗</span></a>
+<a href="./revisao_prova/" class="exercise">Revisão de Prova<span aria-hidden="true">↗</span></a></div>
+      </details>
+      <p class="note">Quer ver o código? Os arquivos dos projetos estão no <a href="https://github.com/xqrens/Portifolio" target="_blank" rel="noopener noreferrer" style="color:var(--violet);text-decoration:underline;text-underline-offset:3px">repositório do portfólio</a>.</p>
     </div>
-
-    <section class="section" id="sobre" aria-labelledby="aboutTitle">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow">01 <span class="line"></span> QUEM SOU</span><h2 id="aboutTitle">Sobre <span class="accent">mim.</span></h2></div>
-          <p>Minha rotina, meus interesses e os projetos que gosto de criar.</p>
-        </div>
-        <div class="about-layout">
-          <div class="about-copy">
-            <p>Meu nome é <strong>Luiz Eduardo</strong>. Atualmente curso <strong>Aprendizagem Industrial de Assistente Administrativo</strong> e trabalho como <strong>jovem aprendiz nos Correios</strong>. Tenho projetos de programação feitos durante meus estudos e continuo melhorando o código para praticar o que aprendi.</p>
-            <p>Antes do curso atual, estudei disciplinas do <strong>Técnico em Desenvolvimento de Sistemas</strong>, como Banco de Dados, Lógica de Programação, Modelagem de Sistemas e Programação de Aplicativos. <strong>Não concluí essa formação.</strong> Meu curso atual é <strong>Aprendizagem Industrial de Assistente Administrativo</strong>, ainda em andamento.</p>
-            <p>Gosto de ver uma ideia sair da cabeça e virar alguma coisa que funciona na tela. Também gosto de animes, mangás e histórias que fazem pensar. Essas referências aparecem no visual do site, mas o foco aqui continua sendo <strong>meu trabalho e o que estou aprendendo</strong>.</p>
-            <div class="about-facts">
-              <div class="fact"><small>ESTUDANDO</small><strong>Aprendizagem Industrial de Assistente Administrativo (em andamento)</strong></div>
-              <div class="fact"><small>TRABALHO</small><strong>Jovem aprendiz nos Correios</strong></div>
-              <div class="fact"><small>ESTUDOS ANTERIORES</small><strong>Técnico em Desenvolvimento de Sistemas (não concluído)</strong></div>
-              <div class="fact"><small>PRÁTICA</small><strong>Projetos de programação</strong></div>
-            </div>
-            <div class="stack-heading">FERRAMENTAS USADAS NOS PROJETOS</div>
-            <div class="stack-list" aria-label="Ferramentas utilizadas em projetos"><span class="stack-tag">HTML</span><span class="stack-tag">CSS</span><span class="stack-tag">JavaScript</span><span class="stack-tag">Git</span><span class="stack-tag">GitHub</span></div>
-          </div>
-          <aside class="about-terminal" aria-label="Resumo pessoal em formato de terminal">
-            <div class="term-head"><span>about-me.json</span><div class="term-lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
-            <div class="term-body">
-              <p class="command">$ cat /home/luiz/about-me.json</p>
-              <p><span class="key">"nome"</span>: <span class="value">"Luiz Eduardo"</span>,<br><span class="key">"curso"</span>: <span class="value">"Aprendizagem Industrial de Assistente Administrativo"</span>,<br><span class="key">"trabalho"</span>: <span class="value">"Jovem aprendiz / Correios"</span>,<br><span class="key">"estudos_anteriores"</span>: <span class="value">"Técnico em Desenvolvimento de Sistemas (não concluído)"</span>,<br><span class="key">"status"</span>: <span class="value">"em evolução"</span></p>
-              <p class="comment">// Referências visuais também contam histórias.</p>
-              <div class="term-image">
-                <figure><img src="./Img/5.jpg" alt="Arte de anime com Rei Ayanami e interface de computador retrô" loading="lazy" width="736" height="417"><figcaption>EVANGELION / REI</figcaption></figure>
-                <figure><img src="./Img/10.jpg" alt="Ilustração em preto e branco de personagem de anime com detalhe laranja" loading="lazy" width="736" height="417"><figcaption>ANIME / ART STUDY</figcaption></figure>
-              </div>
-            </div>
-            <div class="term-foot">luiz@portfolio:~$ <span class="mint">▌</span> ready for new projects</div>
-          </aside>
+  </section>
+  <section class="content contact" id="contatos" aria-labelledby="title-contacts">
+    <div class="container">
+      <div class="contact-box">
+        <span class="section-kicker">Contato</span>
+        <h2 id="title-contacts">Vamos conversar?</h2>
+        <p>Para falar comigo, ver meus códigos ou acompanhar os projetos, é só acessar um dos links abaixo.</p>
+        <div class="contact-links">
+          <a class="button primary" href="https://github.com/xqrens" target="_blank" rel="noopener noreferrer">GitHub @xqrens <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://www.instagram.com/lxqrens/" target="_blank" rel="noopener noreferrer">Instagram @lxqrens <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </section>
-
-<section class="section projects-section" id="projetos" aria-labelledby="projectsTitle">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow">02 <span class="line"></span> MEUS TRABALHOS</span><h2 id="projectsTitle">Meus <span class="accent">projetos.</span></h2></div>
-          <div class="projects-stats"><div class="metric"><b>24</b><span>PROJETOS</span></div><div class="metric"><b>02</b><span>DESTAQUES</span></div></div>
-        </div>
-        <div class="feature-grid">
-          <article class="feature feature-primary">
-            <div class="feature-art" aria-hidden="true"></div>
-            <div class="feature-top"><span class="feature-type">DESTAQUE / 01</span><span class="feature-state">PROJETO PESSOAL</span></div>
-            <h3>Mente em Flor ✳</h3>
-            <p>Projeto educativo sobre saúde mental que reúne orientações de autocuidado, espaços de reflexão e recursos de apoio em uma experiência acessível e acolhedora.</p>
-            <div class="feature-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ACOLHIMENTO</span></div>
-            <div class="feature-bottom"><a class="btn mint-button" href="https://xqrens-portifolio.vercel.app/" target="_blank" rel="noopener noreferrer">Visitar projeto ↗</a><a class="card-link" href="https://github.com/xqrens/Portifolio/tree/main/mente-em-flor" target="_blank" rel="noopener noreferrer">Ver código ↗</a></div>
-          </article>
-          <article class="feature feature-secondary">
-            <div class="feature-art" aria-hidden="true"></div>
-            <div class="feature-top"><span class="feature-type">DESTAQUE / 02</span><span class="feature-state">PORTFÓLIO PESSOAL</span></div>
-            <h3>Este portfólio.</h3>
-            <p>Meu espaço para reunir projetos reais, mostrar o que aprendi e compartilhar ideias. Com 24 trabalhos, prévias interativas e um visual que tem a minha personalidade.</p>
-            <div class="feature-tags"><span>FRONT-END</span><span>RESPONSIVO</span><span>GITHUB</span></div>
-            <div class="feature-bottom"><a class="btn ghost" href="https://github.com/xqrens/Portifolio/tree/main/projetos" target="_blank" rel="noopener noreferrer">Explorar código ↗</a></div>
-          </article>
-        </div>
-        <div class="repo-bar">
-          <div class="repo-bar-copy"><h3>Atividades e exercícios</h3><p>/projetos · arquivo de aprendizado · 19 exercícios + 5 projetos JavaScript</p></div>
-          <div class="project-search"><label for="projectSearch" aria-hidden="true">⌕</label><input id="projectSearch" type="search" placeholder="Pesquisar um trabalho..." maxlength="80" autocomplete="off" aria-label="Pesquisar um trabalho pelo nome ou descrição"></div>
-        </div>
-        <div class="filter-row" role="group" aria-label="Filtrar os trabalhos">
-          <button class="filter-btn" type="button" data-filter="todos" aria-pressed="true">Todos</button>
-          <button class="filter-btn" type="button" data-filter="html" aria-pressed="false">HTML</button>
-          <button class="filter-btn" type="button" data-filter="css" aria-pressed="false">CSS</button>
-          <button class="filter-btn" type="button" data-filter="pagina" aria-pressed="false">Páginas</button>
-<button class="filter-btn" type="button" data-filter="js" aria-pressed="false">JavaScript ✳</button>
-        </div>
-        <div class="xq-project-tools" aria-label="Ferramentas da galeria de projetos">
-          <div class="xq-tool-actions">
-            <button class="xq-tool-button" type="button" id="xqSurprise">✳ Me surpreenda</button>
-            <button class="xq-tool-button" type="button" id="xqSavedToggle" aria-controls="xqSavedPanel" aria-expanded="false">♡ Favoritos <span id="xqSavedCount">0</span></button>
-            <button class="xq-tool-button" type="button" id="xqFocus" aria-pressed="false">◎ Modo foco</button>
-          </div>
-          <div class="xq-theme-controls" role="group" aria-label="Escolher cor de destaque">
-            <span class="xq-tool-caption">Cor do site</span>
-            <button class="xq-tone-button" style="--tone:#c1bbff" type="button" data-xq-tone="violet" data-xq-label="Violeta" aria-label="Tema violeta" aria-pressed="true"></button>
-            <button class="xq-tone-button" style="--tone:#99e5cc" type="button" data-xq-tone="mint" data-xq-label="Menta" aria-label="Tema menta" aria-pressed="false"></button>
-            <button class="xq-tone-button" style="--tone:#a7cfff" type="button" data-xq-tone="ice" data-xq-label="Azul-gelo" aria-label="Tema azul-gelo" aria-pressed="false"></button>
-          </div>
-        </div>
-        <div class="xq-saved-panel" id="xqSavedPanel" hidden>
-          <h3>Seu cantinho de favoritos ♡</h3>
-          <p>Os projetos salvos ficam neste navegador, sem cadastro e sem enviar dados a ninguém.</p>
-          <ul id="xqSavedList"></ul>
-        </div>
-        <div class="project-grid" id="projectGrid" aria-label="Lista dos meus 24 projetos">
-          <article class="project-card" data-category="html" data-title="Projeto Erro">
-            <div class="project-top"><span class="project-index">/01</span><span class="project-category">HTML</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><img src="./projeto_erro/assets/foto1.png" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Erro</span></div>
-            <h4>Projeto Erro</h4>
-            <p>Exercício introdutório de HTML para compreender como a estrutura de uma página comunica informações ao visitante.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_erro/index.html" aria-label="Abrir prévia interativa de Projeto Erro">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_erro/index.html" aria-label="Abrir Projeto Erro">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Álbum">
-            <div class="project-top"><span class="project-index">/02</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><img src="./projeto_album/assets/j1.jpg" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Álbum</span></div>
-            <h4>Projeto Álbum</h4>
-            <p>Organização de imagens e legendas em uma galeria web, com foco em hierarquia de conteúdo e leitura visual.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_album/index.html" aria-label="Abrir prévia interativa de Projeto Álbum">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_album/index.html" aria-label="Abrir Projeto Álbum">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="css" data-title="Projeto Botão">
-            <div class="project-top"><span class="project-index">/03</span><span class="project-category">CSS</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Botão</span></div>
-            <h4>Projeto Botão</h4>
-            <p>Estudo de estilos de botões em CSS, explorando como forma, contraste e estados visuais orientam a interação.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_botao/index.html" aria-label="Abrir prévia interativa de Projeto Botão">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_botao/index.html" aria-label="Abrir Projeto Botão">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Currículo">
-            <div class="project-top"><span class="project-index">/04</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="mint" aria-hidden="true"><img src="./projeto_curriculo/assets/foto.jpg" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Currículo</span></div>
-            <h4>Projeto Currículo</h4>
-            <p>Construção de um currículo digital, priorizando hierarquia de informações e apresentação profissional.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_curriculo/index.html" aria-label="Abrir prévia interativa de Projeto Currículo">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_curriculo/index.html" aria-label="Abrir Projeto Currículo">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Diário">
-            <div class="project-top"><span class="project-index">/05</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Diário</span></div>
-            <h4>Projeto Diário</h4>
-            <p>Registro de partidas e treinos por data, exercitando a organização de informações recorrentes.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_diario/index.html" aria-label="Abrir prévia interativa de Projeto Diário">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_diario/index.html" aria-label="Abrir Projeto Diário">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Evento">
-            <div class="project-top"><span class="project-index">/06</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><img src="./projeto_evento/assets/9a43bf169412131.644bf79337e13.jpg" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Evento</span></div>
-            <h4>Projeto Evento</h4>
-            <p>Página informativa de evento, estruturada para facilitar a consulta das informações mais importantes.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_evento/index.html" aria-label="Abrir prévia interativa de Projeto Evento">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_evento/index.html" aria-label="Abrir Projeto Evento">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="css" data-title="Projeto Fundo">
-            <div class="project-top"><span class="project-index">/07</span><span class="project-category">CSS</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><img src="./projeto_fundo/styles/aura1.png" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Fundo</span></div>
-            <h4>Projeto Fundo</h4>
-            <p>Exploração de imagens de fundo, cores e contraste para entender como o CSS constrói a atmosfera de uma interface.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_fundo/index.html" aria-label="Abrir prévia interativa de Projeto Fundo">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_fundo/index.html" aria-label="Abrir Projeto Fundo">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="css" data-title="Projeto Margin">
-            <div class="project-top"><span class="project-index">/08</span><span class="project-category">CSS</span></div>
-            <div class="xq-project-thumb" data-art="mint" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Margin</span></div>
-            <h4>Projeto Margin</h4>
-            <p>Experimentos com margens e espaçamentos para compreender o ritmo visual entre blocos de conteúdo.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_margin/index.html" aria-label="Abrir prévia interativa de Projeto Margin">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_margin/index.html" aria-label="Abrir Projeto Margin">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="html" data-title="Meu Site">
-            <div class="project-top"><span class="project-index">/09</span><span class="project-category">HTML</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Meu Site</span></div>
-            <h4>Meu Site</h4>
-            <p>Protótipo de uma página pessoal, unindo estrutura HTML e apresentação de conteúdo autoral.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_meuSite/index.html" aria-label="Abrir prévia interativa de Meu Site">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_meuSite/index.html" aria-label="Abrir Meu Site">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Passatempo">
-            <div class="project-top"><span class="project-index">/10</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><img src="./projeto_passatempo/styles/tenis1.png" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Passatempo</span></div>
-            <h4>Projeto Passatempo</h4>
-            <p>Página temática sobre interesses pessoais, exercitando composição de conteúdo e organização textual.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_passatempo/index.html" aria-label="Abrir prévia interativa de Projeto Passatempo">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_passatempo/index.html" aria-label="Abrir Projeto Passatempo">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Perfil">
-            <div class="project-top"><span class="project-index">/11</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Perfil</span></div>
-            <h4>Projeto Perfil</h4>
-            <p>Página de perfil digital que reúne informações essenciais em uma estrutura simples e visualmente organizada.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_perfil/index.html" aria-label="Abrir prévia interativa de Projeto Perfil">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_perfil/index.html" aria-label="Abrir Projeto Perfil">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Planejador">
-            <div class="project-top"><span class="project-index">/12</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Planejador</span></div>
-            <h4>Projeto Planejador</h4>
-            <p>Organização de elementos relacionados a jogos, com foco em agrupamento de conteúdo e legibilidade.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_planejador/index.html" aria-label="Abrir prévia interativa de Projeto Planejador">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_planejador/index.html" aria-label="Abrir Projeto Planejador">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Receita">
-            <div class="project-top"><span class="project-index">/13</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><img src="./projeto_receita/assets/bolo-chocolate.jpg" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Receita</span></div>
-            <h4>Projeto Receita</h4>
-            <p>Estruturação de ingredientes e etapas de preparo, buscando facilitar a leitura sequencial de uma receita.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_receita/index.html" aria-label="Abrir prévia interativa de Projeto Receita">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_receita/index.html" aria-label="Abrir Projeto Receita">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="css" data-title="Projeto Seletor">
-            <div class="project-top"><span class="project-index">/14</span><span class="project-category">CSS</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Seletor</span></div>
-            <h4>Projeto Seletor</h4>
-            <p>Estudo de seletores CSS para aplicar estilos com precisão e compreender a organização visual da página.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_seletor/index.html" aria-label="Abrir prévia interativa de Projeto Seletor">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_seletor/index.html" aria-label="Abrir Projeto Seletor">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="html" data-title="Projeto Semáforo">
-            <div class="project-top"><span class="project-index">/15</span><span class="project-category">HTML</span></div>
-            <div class="xq-project-thumb" data-art="mint" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Semáforo</span></div>
-            <h4>Projeto Semáforo</h4>
-            <p>Representação dos estados de um semáforo, explorando cor e sinalização como linguagem visual.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_sem%C3%A1foro/index.html" aria-label="Abrir prévia interativa de Projeto Semáforo">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_sem%C3%A1foro/index.html" aria-label="Abrir Projeto Semáforo">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Vídeo">
-            <div class="project-top"><span class="project-index">/16</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Projeto Vídeo</span></div>
-            <h4>Projeto Vídeo</h4>
-            <p>Integração de conteúdo audiovisual a uma página HTML, explorando recursos nativos de mídia.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_video/index.html" aria-label="Abrir prévia interativa de Projeto Vídeo">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_video/index.html" aria-label="Abrir Projeto Vídeo">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="pagina" data-title="Projeto Visita">
-            <div class="project-top"><span class="project-index">/17</span><span class="project-category">PÁGINA</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><img src="./projeto_visita/assets/41d86d2aba9e93795d31baccb85c6bd527ce1e27.jpg" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Projeto Visita</span></div>
-            <h4>Projeto Visita</h4>
-            <p>Criação de um cartão de visita digital para apresentar informações de forma compacta e organizada.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./projeto_visita/index.html" aria-label="Abrir prévia interativa de Projeto Visita">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./projeto_visita/index.html" aria-label="Abrir Projeto Visita">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="html" data-title="Prova">
-            <div class="project-top"><span class="project-index">/18</span><span class="project-category">HTML</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><img src="./prova/assets/notebook.png" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Prova</span></div>
-            <h4>Prova</h4>
-            <p>Aplicação prática dos fundamentos de desenvolvimento web em uma atividade avaliativa.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./prova/index.html" aria-label="Abrir prévia interativa de Prova">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./prova/index.html" aria-label="Abrir Prova">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="project-card" data-category="html" data-title="Revisão Prova">
-            <div class="project-top"><span class="project-index">/19</span><span class="project-category">HTML</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><img src="./revisao_prova/assets/logo-coca-black.png" alt="" loading="lazy" decoding="async"><span class="xq-thumb-title">Revisão Prova</span></div>
-            <h4>Revisão Prova</h4>
-            <p>Revisão de conceitos de desenvolvimento web por meio de exercícios e estruturação de páginas.</p>
-            <button class="xq-preview-trigger" type="button" data-preview-target="./revisao_prova/index.html" aria-label="Abrir prévia interativa de Revisão Prova">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./revisao_prova/index.html" aria-label="Abrir Revisão Prova">Ver projeto <span aria-hidden="true">↗</span></a>
-          </article>
-<article class="project-card" data-category="js" data-title="Paleta Lab" data-lab="true">
-<div class="project-top"><span class="project-index">/20</span><span class="project-category">JAVASCRIPT</span></div>
-            <div class="xq-project-thumb" data-art="mint" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Paleta Lab</span></div>
-<h4>Paleta Lab</h4><p>Ferramenta interativa de paletas que gera combinações, permite fixar cores e copiar valores HEX.</p><div class="lab-card-tag">JS / CORES / INTERATIVO ✳</div>
-<button class="xq-preview-trigger" type="button" data-preview-target="./lab-paletas/index.html" aria-label="Abrir prévia interativa de Paleta Lab">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./lab-paletas/index.html">Testar projeto <span aria-hidden="true">↗</span></a></article>
-<article class="project-card" data-category="js" data-title="Focus Room" data-lab="true">
-<div class="project-top"><span class="project-index">/21</span><span class="project-category">JAVASCRIPT</span></div>
-            <div class="xq-project-thumb" data-art="blue" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Focus Room</span></div>
-<h4>Focus Room</h4><p>Temporizador para sessões de estudo e pausas, com controles de início, pausa e reinício.</p><div class="lab-card-tag">JS / FOCO / INTERATIVO ✳</div>
-<button class="xq-preview-trigger" type="button" data-preview-target="./lab-foco/index.html" aria-label="Abrir prévia interativa de Focus Room">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./lab-foco/index.html">Testar projeto <span aria-hidden="true">↗</span></a></article>
-<article class="project-card" data-category="js" data-title="Quiz do Dev" data-lab="true">
-<div class="project-top"><span class="project-index">/22</span><span class="project-category">JAVASCRIPT</span></div>
-            <div class="xq-project-thumb" data-art="purple" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Quiz do Dev</span></div>
-<h4>Quiz do Dev</h4><p>Quiz técnico com seis questões sobre HTML, CSS e JavaScript e cálculo de pontuação.</p><div class="lab-card-tag">JS / QUIZ / INTERATIVO ✳</div>
-<button class="xq-preview-trigger" type="button" data-preview-target="./lab-quiz/index.html" aria-label="Abrir prévia interativa de Quiz do Dev">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./lab-quiz/index.html">Testar projeto <span aria-hidden="true">↗</span></a></article>
-<article class="project-card" data-category="js" data-title="Memory.exe" data-lab="true">
-<div class="project-top"><span class="project-index">/23</span><span class="project-category">JAVASCRIPT</span></div>
-            <div class="xq-project-thumb" data-art="mint" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Memory.exe</span></div>
-<h4>Memory.exe</h4><p>Jogo de memória com seis pares de símbolos e contador de jogadas, praticando lógica e estado em JavaScript.</p><div class="lab-card-tag">JS / JOGO / INTERATIVO ✳</div>
-<button class="xq-preview-trigger" type="button" data-preview-target="./lab-memoria/index.html" aria-label="Abrir prévia interativa de Memory.exe">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./lab-memoria/index.html">Testar projeto <span aria-hidden="true">↗</span></a></article>
-<article class="project-card" data-category="js" data-title="Notas no navegador" data-lab="true">
-<div class="project-top"><span class="project-index">/24</span><span class="project-category">JAVASCRIPT</span></div>
-            <div class="xq-project-thumb" data-art="amber" aria-hidden="true"><span class="xq-thumb-symbol">◈</span><span class="xq-thumb-title">Notas no navegador</span></div>
-<h4>Notas no navegador</h4><p>Bloco de notas local que usa localStorage para guardar ideias sem exigir conta ou servidor.</p><div class="lab-card-tag">JS / NOTAS / INTERATIVO ✳</div>
-<button class="xq-preview-trigger" type="button" data-preview-target="./lab-notas/index.html" aria-label="Abrir prévia interativa de Notas no navegador">Prévia ao vivo <span aria-hidden="true">↗</span></button>
-            <a class="card-link" href="./lab-notas/index.html">Testar projeto <span aria-hidden="true">↗</span></a></article>
-        </div>
-        <p id="noProjects" class="empty-results" role="status" hidden>Nenhum projeto encontrado. Tenta outra palavra ou limpa os filtros.</p>
-        <div class="project-footer"><span id="projectCount" role="status" aria-live="polite">24 projetos disponíveis</span><button class="btn ghost" type="button" id="showAllProjects" aria-expanded="false">Ver todos os 24 trabalhos ↓</button></div>
-      </div>
-    </section>
-
-    
-    <section class="section xq-apps-section" id="xq-apps" aria-labelledby="xqAppsTitle">
-      <div class="container">
-        <div class="xq-apps-top">
-          <div><span class="eyebrow">03 <span class="line"></span> MINIAPLICATIVOS</span>
-            <h2 class="xq-apps-title" id="xqAppsTitle">Seu universo de <span>apps.</span></h2>
-            <p class="xq-apps-subtitle">Dez ferramentas roxas para testar no navegador. Organização, estudos, finanças, criação e lazer, tudo num só espaço.</p>
-          </div>
-          <a class="xq-apps-hub" href="./apps/">Abrir central de apps ↗</a>
-        </div>
-        <div class="xq-apps-grid">
-          <a class="xq-apps-card" href="./apps/os/" aria-label="Abrir XQRens OS">
-            <span class="xq-apps-icon" aria-hidden="true">✦</span>
-            <span class="xq-apps-type">01 / Organização</span>
-            <h3>XQRens OS</h3><p>Tarefas, prazos e anotações.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/violet-finance/" aria-label="Abrir Violet Finance">
-            <span class="xq-apps-icon" aria-hidden="true">◈</span>
-            <span class="xq-apps-type">02 / Finanças</span>
-            <h3>Violet Finance</h3><p>Registre despesas e receitas.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/senai-hub/" aria-label="Abrir SENAI Hub">
-            <span class="xq-apps-icon" aria-hidden="true">▦</span>
-            <span class="xq-apps-type">03 / Estudos</span>
-            <h3>SENAI Hub</h3><p>Atividades, matérias e notas.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/violet-chat/" aria-label="Abrir Violet Chat">
-            <span class="xq-apps-icon" aria-hidden="true">✉</span>
-            <span class="xq-apps-type">04 / Demo de chat</span>
-            <h3>Violet Chat</h3><p>Mensagens e temas locais.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/quiet-room/" aria-label="Abrir Quiet Room">
-            <span class="xq-apps-icon" aria-hidden="true">☾</span>
-            <span class="xq-apps-type">05 / Diário</span>
-            <h3>Quiet Room</h3><p>Um espaço pessoal para escrever.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/manga-archive/" aria-label="Abrir Manga Archive">
-            <span class="xq-apps-icon" aria-hidden="true">▤</span>
-            <span class="xq-apps-type">06 / Coleção</span>
-            <h3>Manga Archive</h3><p>Mangás, animes e progresso.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/focus-void/" aria-label="Abrir Focus Void">
-            <span class="xq-apps-icon" aria-hidden="true">◷</span>
-            <span class="xq-apps-type">07 / Produtividade</span>
-            <h3>Focus Void</h3><p>Foco, pausas e cronômetro.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/worktrack/" aria-label="Abrir WorkTrack">
-            <span class="xq-apps-icon" aria-hidden="true">▣</span>
-            <span class="xq-apps-type">08 / Trabalho</span>
-            <h3>WorkTrack</h3><p>Registros de aprendizagem.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/xqrens-studio/" aria-label="Abrir XQRens Studio">
-            <span class="xq-apps-icon" aria-hidden="true">◇</span>
-            <span class="xq-apps-type">09 / Projetos</span>
-            <h3>XQRens Studio</h3><p>Rascunhos para o portfólio.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-          <a class="xq-apps-card" href="./apps/pocket-tools/" aria-label="Abrir Pocket Tools">
-            <span class="xq-apps-icon" aria-hidden="true">⚙</span>
-            <span class="xq-apps-type">10 / Utilidades</span>
-            <h3>Pocket Tools</h3><p>Calculadora, senhas e mais.</p>
-            <span class="xq-apps-open">Testar aplicativo ↗</span>
-          </a>
-        </div>
-        <p class="xq-apps-note">Versões locais de teste: os dados ficam no navegador, sem sincronização entre dispositivos. O Violet Chat é uma demonstração, não um mensageiro online.</p>
-      </div>
-    </section>
-
-    <section class="section spotify-section" id="spotify" aria-labelledby="spotifyTitle">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow">03 <span class="line"></span> MUSIC / XQRENS</span><h2 id="spotifyTitle">Minha <span class="accent">frequência.</span></h2></div>
-          <p>As músicas que me acompanham quando estou programando, estudando ou simplesmente curtindo meu tempo.</p>
-        </div>
-        <div class="spotify-grid">
-          <div class="spotify-hero">
-            <div class="spotify-meta"><span>● SOUND ARCHIVE</span><span>2026 / XQRENS</span></div>
-            <div class="spotify-disc" aria-hidden="true"><div class="spotify-disc-center">XQ<br><small>RENS</small></div></div>
-            <div class="spotify-hero-copy"><span class="spotify-kicker">PLAYLISTS / REFERÊNCIAS</span><h3>Trilhas de<br><em>outro mundo.</em></h3><p>Rock, dias de curso e músicas pra levar pra escola. Três playlists, três frequências diferentes. Escolha uma e abra o player sem sair daqui.</p><a class="btn primary" href="https://open.spotify.com/user/31ydaudx7rf6gusyu7bned2tf65i" target="_blank" rel="noopener noreferrer">Conhecer meu Spotify ↗</a></div>
-          </div>
-          <div class="spotify-shelf">
-            <div class="spotify-shelf-head"><div><span class="spotify-kicker">ESCOLHA SUA FREQUÊNCIA</span><h3>Minhas playlists<span class="spotify-title-dot">.</span></h3><p>Toque em <strong>Ouvir aqui</strong> para revelar o player.</p></div><span class="spotify-counter" id="spotifyCounter">03 PLAYLISTS</span></div>
-            <div id="spotifyPlaylists" class="spotify-playlists"><div class="spotify-empty"><span aria-hidden="true">♫</span><strong>Um lugar para meus sons.</strong><p>Estou preparando a seleção das minhas playlists públicas. Até lá, meu Spotify está aberto para explorar.</p><a href="https://open.spotify.com/user/31ydaudx7rf6gusyu7bned2tf65i" target="_blank" rel="noopener noreferrer">Visitar meu perfil ↗</a></div></div>
-            <div class="spotify-footnote"><span class="spotify-live-dot" aria-hidden="true"></span> MINHA TRILHA SONORA / SEM AUTOPLAY</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section mente-section" id="mente" aria-labelledby="menteTitle">
-      <div class="container">
-        <div class="mente-wrap">
-          <div class="mente-layout">
-            <div class="mente-copy">
-              <span class="eyebrow mint">04 <span class="line"></span> PROJETO EM DESTAQUE</span>
-              <h2 id="menteTitle">Mente <em>em Flor.</em></h2>
-              <p>Criei o Mente em Flor para falar sobre saúde mental de um jeito acolhedor. A ideia é reunir dicas práticas, espaços de reflexão, pausas e informações de onde procurar ajuda.</p>
-              <p>É um trabalho educativo e pessoal, feito para conscientizar e incentivar conversas importantes. Não oferece diagnóstico nem substitui acompanhamento profissional.</p>
-              <div class="mente-tags"><span>SAÚDE MENTAL</span><span>AUTOCUIDADO</span><span>HTML + CSS + JS</span></div>
-              <div class="mente-links"><a class="btn mint-button" href="https://xqrens-portifolio.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Mente em Flor ↗</a><a class="btn ghost" href="https://github.com/xqrens/Portifolio/tree/main/mente-em-flor" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a></div>
-              <div class="mente-note">CVV 188 · RECURSOS E APOIO ESTÃO DISPONÍVEIS NO PROJETO</div>
-            </div>
-            <div class="mente-preview" aria-label="Prévia ilustrativa do projeto Mente em Flor">
-              <div class="mente-preview-head"><i aria-hidden="true"></i> mente-em-flor / index.html <span aria-hidden="true">↗</span></div>
-              <div class="mente-preview-body"><div class="flower" aria-hidden="true">✳</div><div><strong>um respiro<br>de cada vez.</strong><p>Cuidar de si também pode começar com uma pequena pausa.</p></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section class="section xq-workflow" id="bastidores" aria-labelledby="xqBastidoresTitle">
-      <div class="container">
-        <div class="xq-workflow-header">
-          <span class="eyebrow">05 <span class="line"></span> IDEIAS EM MOVIMENTO</span>
-          <h2 id="xqBastidoresTitle">Por trás de <span class="accent">cada tela.</span></h2>
-          <p>Um pouco do meu jeito de aprender, das melhorias feitas neste portfólio e de respostas para quem está conhecendo meus projetos.</p>
-        </div>
-        <div class="xq-process-grid" aria-label="Três etapas de criação">
-          <article class="xq-process-card"><span class="num">01</span><h3>Entender</h3><p>Começo identificando o objetivo da página e o que precisa ficar claro para quem vai usar.</p></article>
-          <article class="xq-process-card"><span class="num">02</span><h3>Experimentar</h3><p>Transformo ideias em HTML, CSS e JavaScript e testo o comportamento das interações.</p></article>
-          <article class="xq-process-card"><span class="num">03</span><h3>Melhorar</h3><p>Reviso organização, legibilidade, celular e acessibilidade. O projeto não precisa parar na primeira versão.</p></article>
-        </div>
-        <div class="xq-inside-grid">
-          <div class="xq-inside-panel">
-            <h3>Diário de evolução.</h3>
-            <ol class="xq-changelog">
-              <li><strong>Novembro de 2026 · Studio</strong>Refinamento visual, comandos de navegação, favoritos, compartilhamento e personalização do portfólio.</li>
-              <li><strong>Novembro de 2026 · Projetos em foco</strong>Prévias interativas, estudos de caso e apresentação mais clara da formação e da trajetória.</li>
-              <li><strong>Outubro de 2026 · Novos laboratórios</strong>Projetos pessoais de JavaScript com exercícios práticos e experiências interativas.</li>
-            </ol>
-          </div>
-          <div class="xq-inside-panel xq-faq">
-            <h3>Perguntas rápidas.</h3>
-            <details><summary>Você trabalha como desenvolvedor?</summary><p>Não. Atualmente sou jovem aprendiz nos Correios e curso Aprendizagem Industrial de Assistente Administrativo. Programação é uma área que estudei e continuo praticando em projetos pessoais.</p></details>
-            <details><summary>Posso testar os projetos?</summary><p>Sim! Cada cartão tem um link para abrir o trabalho e uma prévia interativa. Alguns exercícios são simples porque foram feitos para estudar fundamentos.</p></details>
-            <details><summary>Onde vejo o código?</summary><p>O repositório é público no <a href="https://github.com/xqrens/Portifolio" target="_blank" rel="noopener noreferrer">GitHub</a>. Lá estão os arquivos e o histórico de mudanças.</p></details>
-            <details><summary>Como mandar uma sugestão?</summary><p>Você pode <a href="https://github.com/xqrens/Portifolio/issues/new/choose" target="_blank" rel="noopener noreferrer">abrir uma sugestão no GitHub</a> ou acessar os canais listados na seção de contato.</p></details>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contato" aria-labelledby="contactTitle">
-      <div class="container contact-panel">
-        <div class="contact-copy">
-          <span class="eyebrow">06 <span class="line"></span> ENTRE EM CONTATO</span>
-          <h2 id="contactTitle">Vamos trocar <span class="accent">uma ideia?</span></h2>
-          <p>Quer ver meus projetos, mandar um feedback ou acompanhar o que estou estudando? Estes são meus links principais.</p>
-          <a class="btn primary" href="https://github.com/xqrens/Portifolio/issues/new/choose" target="_blank" rel="noopener noreferrer">Deixar uma sugestão ↗</a>
-        </div>
-        <div class="contact-socials">
-          <a class="social-link" href="https://github.com/xqrens" target="_blank" rel="noopener noreferrer"><span><strong>GitHub</strong><small>github.com/xqrens</small></span><b aria-hidden="true">↗</b></a>
-          <a class="social-link" href="https://www.instagram.com/lxqrens/" target="_blank" rel="noopener noreferrer"><span><strong>Instagram</strong><small>@lxqrens</small></span><b aria-hidden="true">↗</b></a>
-          <a class="social-link" href="https://open.spotify.com/user/31ydaudx7rf6gusyu7bned2tf65i" target="_blank" rel="noopener noreferrer"><span><strong>Spotify</strong><small>Playlists e músicas</small></span><b aria-hidden="true">↗</b></a>
-          <a class="social-link" href="https://github.com/xqrens/Portifolio" target="_blank" rel="noopener noreferrer"><span><strong>Código do portfólio</strong><small>xqrens / Portifolio</small></span><b aria-hidden="true">↗</b></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <small>© 2026 · Luiz Eduardo / XQRENS. Feito com HTML, CSS e JavaScript.</small>
-      <div class="footer-links"><button type="button" class="punpun-secret" id="punpunSecret" aria-haspopup="dialog" aria-controls="punpunDialog" aria-label="Revelar mensagem secreta inspirada em Oyasumi Punpun" title="Há algo escondido aqui">✳</button><a href="#inicio">Voltar ao topo ↑</a><a href="https://github.com/xqrens/Portifolio" target="_blank" rel="noopener noreferrer">Repositório ↗</a></div>
     </div>
-  </footer>
-  <dialog class="punpun-dialog" id="punpunDialog" aria-labelledby="punpunDialogTitle" aria-describedby="punpunDialogDescription">
-    <div class="punpun-dialog-top"><span>ARQUIVO SECRETO / PUNPUN_01</span><button class="punpun-close" type="button" id="punpunClose" aria-label="Fechar mensagem secreta">×</button></div>
-    <div class="punpun-dialog-body">
-      <span class="punpun-symbol" aria-hidden="true">✳</span>
-      <p class="punpun-eyebrow">UMA REFLEXÃO PARA QUEM CHEGOU ATÉ AQUI</p>
-      <h2 id="punpunDialogTitle">No silêncio, a gente muda.</h2>
-      <p class="punpun-quote" id="punpunDialogDescription">“Mesmo quando o mundo parece parado, alguma coisa dentro de nós continua mudando.”</p>
-      <p class="punpun-credit">Frase original inspirada nos temas de <cite>Oyasumi Punpun</cite>, de Inio Asano. Não é uma citação do mangá.</p>
-    </div>
-  </dialog>
-  <button type="button" id="motionSwitch" class="motion-switch" aria-label="Alternar animações" aria-pressed="false" hidden><span aria-hidden="true">✳</span><span id="motionSwitchLabel">Efeitos</span></button>
-  <dialog id="xqPreviewDialog" class="xq-preview-dialog" aria-labelledby="xqPreviewTitle">
-    <div class="xq-preview-head"><div><h2 id="xqPreviewTitle">Prévia do projeto</h2><p>DEMONSTRAÇÃO AO VIVO / XQRENS</p></div><button id="xqPreviewClose" type="button" aria-label="Fechar prévia">×</button></div>
-    <div class="xq-preview-frame"><iframe id="xqPreviewIframe" title="Prévia interativa do projeto" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <div class="xq-preview-foot"><span>O projeto é carregado somente ao abrir.</span><a id="xqPreviewOpen" href="./" target="_blank" rel="noopener noreferrer">Abrir em outra aba ↗</a></div>
-  </dialog>
-  <dialog class="xq-command" id="xqCommand" aria-label="Busca rápida de projetos e seções">
-    <div class="xq-command-head">
-      <span aria-hidden="true">⌕</span>
-      <input id="xqCommandInput" type="search" aria-label="Digite o nome de uma seção ou projeto" aria-controls="xqCommandResults" placeholder="Pesquisar projetos, seções..." autocomplete="off">
-      <button id="xqCommandClose" class="xq-command-close" type="button" aria-label="Fechar busca">ESC</button>
-    </div>
-    <ul class="xq-command-results" id="xqCommandResults" role="listbox" aria-label="Resultados da busca"></ul>
-    <div class="xq-command-foot">↑ ↓ navegar &nbsp; · &nbsp; Enter abrir &nbsp; · &nbsp; Esc fechar</div>
-  </dialog>
-  <button type="button" class="xq-backtop" id="xqBackTop" aria-label="Voltar ao topo da página">↑ Topo</button>
-  <div class="xq-toast" id="xqToast" role="status" aria-live="polite"></div>
+  </section>
+</main>
+<footer><div class="container"><span>© 2026 · Luiz Eduardo</span><span>HTML · CSS · JavaScript</span></div></footer>
 </body>
 </html>
